@@ -14,66 +14,16 @@
     <title>Dead City Royale</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-zgeFFA3w.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B3hT04RO.css">
+    <script type="module" crossorigin src="./assets/index-DYk_BoG1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CY7K6-BH.css">
   </head>
   <body>
     <div id="app">
       <canvas id="view"></canvas>
       <div id="rotate-hint">Rotate to landscape for best play</div>
 
-      <!-- LOBBY -->
-      <section id="lobby">
-        <div class="feature">
-          <div class="feature-stage">
-            <img id="feature-portrait" alt="" />
-          </div>
-          <div class="feature-shade"></div>
-          <div class="feature-copy">
-            <span id="feature-rarity" class="chip">STARTER</span>
-            <h2 id="feature-name">LUMA</h2>
-            <p id="feature-role">Scout</p>
-          </div>
-        </div>
-        <div class="lobby-main">
-          <header class="brand">
-            <div>
-              <p class="eyebrow">BATTLE ROYALE</p>
-              <h1>DEAD CITY <span>ROYALE</span></h1>
-              <p class="map-badge" id="map-badge">MAP: ACIDWORKS · 144 × 120 m</p>
-            </div>
-            <div class="profile" id="profile-chip">
-              <b id="profile-level">LV 1</b>
-              <span id="profile-trophies">120 trophies</span>
-            </div>
-          </header>
-          <div id="map-select" class="map-select" role="group" aria-label="Arena"></div>
-          <div id="rarity-key" class="rarity-key"></div>
-          <div id="hero-list" class="hero-list"></div>
-          <div class="dossier">
-            <div id="stat-bars" class="stats"></div>
-            <div class="kit">
-              <p id="weapon-line"></p>
-              <p><b id="ability-name"></b> <span id="ability-desc"></span></p>
-              <p><b id="passive-name"></b> <span id="passive-desc"></span></p>
-            </div>
-            <div class="loadout">
-              <label class="bolt"><img id="kit-icon" class="bolt-icon" alt="" /><span>KIT <select id="pick-kit"></select></span><em id="kit-stat"></em></label>
-              <label class="bolt"><img id="suit-icon" class="bolt-icon" alt="" /><span>SUIT <select id="pick-suit"></select></span><em id="suit-stat"></em></label>
-              <label class="bolt"><img id="optic-icon" class="bolt-icon" alt="" /><span>OPTIC <select id="pick-optic"></select></span><em id="optic-stat"></em></label>
-              <div id="colourways" class="colours"></div>
-              <label class="trawl"><input id="pick-trawl" type="checkbox" /> TRAWL LIGHT</label>
-            </div>
-          </div>
-          <footer class="launch-row">
-            <div>
-              <p class="eyebrow">SQUAD SIZE</p>
-              <div id="squad-size" class="seg"></div>
-            </div>
-            <button id="play" type="button">PLAY</button>
-          </footer>
-        </div>
-      </section>
+      <!-- LOBBY: Fighter Scene Menus -->
+      <section id="lobby" aria-label="Dead City Royale Main Menu"></section>
 
       <!-- 02-DEPLOYMENT: Squad cards + selected map + single countdown -->
       <section id="deployment" hidden>
@@ -267,6 +217,7 @@
               <span>SURVIVED</span>
             </div>
           </div>
+          <div id="results-rp" class="rp-breakdown" hidden></div>
           <p id="final-killer-line" class="killer-line" hidden>ELIMINATED BY <b id="final-killer-name"></b></p>
           <div class="result-btn-row">
             <button id="btn-again" class="btn-primary" type="button">PLAY AGAIN</button>
