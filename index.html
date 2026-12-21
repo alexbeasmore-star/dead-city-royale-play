@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Dead City Royale" />
+    <meta name="theme-color" content="#000000" />
+    <title>Dead City Royale</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script type="module" crossorigin src="./assets/index-zgeFFA3w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3hT04RO.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="view"></canvas>
+      <div id="rotate-hint">Rotate to landscape for best play</div>
+
+      <!-- LOBBY -->
+      <section id="lobby">
+        <div class="feature">
+          <div class="feature-stage">
+            <img id="feature-portrait" alt="" />
+          </div>
+          <div class="feature-shade"></div>
+          <div class="feature-copy">
+            <span id="feature-rarity" class="chip">STARTER</span>
+            <h2 id="feature-name">LUMA</h2>
+            <p id="feature-role">Scout</p>
+          </div>
+        </div>
+        <div class="lobby-main">
+          <header class="brand">
+            <div>
+              <p class="eyebrow">BATTLE ROYALE</p>
+              <h1>DEAD CITY <span>ROYALE</span></h1>
+              <p class="map-badge" id="map-badge">MAP: ACIDWORKS · 144 × 120 m</p>
+            </div>
+            <div class="profile" id="profile-chip">
+              <b id="profile-level">LV 1</b>
+              <span id="profile-trophies">120 trophies</span>
+            </div>
+          </header>
+          <div id="map-select" class="map-select" role="group" aria-label="Arena"></div>
+          <div id="rarity-key" class="rarity-key"></div>
+          <div id="hero-list" class="hero-list"></div>
+          <div class="dossier">
+            <div id="stat-bars" class="stats"></div>
+            <div class="kit">
+              <p id="weapon-line"></p>
+              <p><b id="ability-name"></b> <span id="ability-desc"></span></p>
+              <p><b id="passive-name"></b> <span id="passive-desc"></span></p>
+            </div>
+            <div class="loadout">
+              <label class="bolt"><img id="kit-icon" class="bolt-icon" alt="" /><span>KIT <select id="pick-kit"></select></span><em id="kit-stat"></em></label>
+              <label class="bolt"><img id="suit-icon" class="bolt-icon" alt="" /><span>SUIT <select id="pick-suit"></select></span><em id="suit-stat"></em></label>
+              <label class="bolt"><img id="optic-icon" class="bolt-icon" alt="" /><span>OPTIC <select id="pick-optic"></select></span><em id="optic-stat"></em></label>
+              <div id="colourways" class="colours"></div>
+              <label class="trawl"><input id="pick-trawl" type="checkbox" /> TRAWL LIGHT</label>
+            </div>
+          </div>
+          <footer class="launch-row">
+            <div>
+              <p class="eyebrow">SQUAD SIZE</p>
+              <div id="squad-size" class="seg"></div>
+            </div>
+            <button id="play" type="button">PLAY</button>
+          </footer>
+        </div>
+      </section>
+
+      <!-- 02-DEPLOYMENT: Squad cards + selected map + single countdown -->
+      <section id="deployment" hidden>
+        <div class="deploy-shell">
+          <div id="deploy-squad" class="deploy-squad"></div>
+          <div class="deploy-arena-card">
+            <h1 id="deploy-map-name" class="deploy-map-name">ACIDWORKS</h1>
+            <div class="deploy-timer-box">
+              <b id="deploy-count">03</b>
+              <span>DEPLOY IN</span>
+            </div>
+            <div class="deploy-map-wrap">
+              <canvas id="brief-map"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01-MATCH-HUD & 03-DOWNED & SPECTATE -->
+      <div id="hud" hidden>
+        <div id="match-info" class="hud-pill">
+          <div class="hud-stat"><b id="match-alive">15</b><span>ALIVE</span></div>
+          <div class="hud-stat"><b id="match-squads">5</b><span>SQUADS</span></div>
+          <div class="hud-stat"><b id="match-kills">0</b><span>KILLS</span></div>
+        </div>
+
+        <button id="btn-menu" class="hud-menu-btn" type="button">MENU</button>
+
+        <div id="spectate-bar" class="spectate-bar" hidden>
+          <span id="spectate-label">SPECTATING · MOOR</span>
+          <button id="btn-spectate-leave" class="spectate-leave" type="button">LEAVE MATCH</button>
+        </div>
+
+        <div id="zone-warn" hidden>OUTSIDE THE SAFE ZONE</div>
+
+        <div id="hero-status" class="hero-status">
+          <div class="hero-status-top">
+            <span id="hud-hero-name">LUMA</span>
+            <span class="hero-status-label">HP / ARMOUR</span>
+          </div>
+          <div class="hero-status-bars">
+            <div class="bar-track bar-hp"><i id="hud-hp-fill"></i></div>
+            <div class="bar-track bar-armor"><i id="hud-armor-fill"></i></div>
+          </div>
+        </div>
+
+        <!-- Touch surfaces: left half for direct screen-space movement, right half for direction / aim -->
+        <div id="pad-left" class="pad">
+          <div id="stick-left" class="stick stick-left">
+            <div id="knob-left" class="knob"></div>
+          </div>
+        </div>
+        <div id="pad-right" class="pad"></div>
+
+        <!-- Quiet right-hand combat controls (01-Match-HUD.png) -->
+        <div id="hud-controls" class="hud-controls">
+          <div class="ctrl-top-row">
+            <button id="btn-heal" class="qbtn" type="button" aria-label="Medkit">
+              <span class="qbtn-icon-wrap">
+                <svg class="qbtn-svg" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="8" width="22" height="16" rx="3" />
+                  <path d="M10 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                  <path d="M14 12v8M10 16h8" />
+                </svg>
+                <span id="heal-count" class="qbtn-badge">1</span>
+              </span>
+              <span class="qbtn-label">MEDKIT</span>
+            </button>
+            <button id="btn-ability" class="qbtn" type="button" aria-label="Ability">
+              <span class="qbtn-icon-wrap">
+                <svg class="qbtn-ring" viewBox="0 0 40 40" aria-hidden="true">
+                  <circle class="qbtn-ring-track" cx="20" cy="20" r="18" pathLength="100" />
+                  <circle id="ability-ring" class="qbtn-ring-fill" cx="20" cy="20" r="18" pathLength="100" />
+                </svg>
+                <svg class="qbtn-svg" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 3L6 16h7l-1 9 10-13h-7l1-9z" />
+                </svg>
+              </span>
+              <span class="qbtn-label">ABILITY</span>
+            </button>
+          </div>
+
+          <div id="ammo-pill" class="ammo-pill">
+            <span>AMMO</span>
+            <b id="ammo-text">12 / 48</b>
+          </div>
+
+          <button id="btn-reload" class="qbtn qbtn-reload" type="button" aria-label="Reload">
+            <span class="qbtn-icon-wrap">
+              <svg class="qbtn-ring" viewBox="0 0 40 40" aria-hidden="true">
+                <circle class="qbtn-ring-track" cx="20" cy="20" r="18" pathLength="100" />
+                <circle id="reload-ring" class="qbtn-ring-fill" cx="20" cy="20" r="18" pathLength="100" />
+              </svg>
+              <svg class="qbtn-svg" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 14a7 7 0 1 1-2.1-5" />
+                <path d="M21 5v5h-5" />
+              </svg>
+            </span>
+            <span class="qbtn-label">RELOAD</span>
+          </button>
+
+          <div id="aim-zone" class="move-zone aim-zone" aria-label="Aim">
+            <div id="stick-aim" class="move-ring aim-ring">
+              <span class="chev chev-n"></span>
+              <span class="chev chev-s"></span>
+              <span class="chev chev-w"></span>
+              <span class="chev chev-e"></span>
+              <div id="knob-aim" class="move-thumb"></div>
+            </div>
+            <span class="move-label">AIM</span>
+          </div>
+        </div>
+
+        <!-- Left-hand MOVE pad: direct screen-space thumb movement -->
+        <div id="move-zone" class="move-zone" aria-label="Move">
+          <div id="stick-right" class="move-ring">
+            <span class="chev chev-n"></span>
+            <span class="chev chev-s"></span>
+            <span class="chev chev-w"></span>
+            <span class="chev chev-e"></span>
+            <div id="knob-right" class="move-thumb"></div>
+          </div>
+          <span class="move-label">MOVE</span>
+        </div>
+
+        <!-- 03-DOWNED card (keeps map + small local halo, hides combat controls) -->
+        <div id="downed-card" class="downed-card" hidden>
+          <h2>DOWNED</h2>
+          <p>A teammate with a medkit can revive you.</p>
+        </div>
+
+        <!-- Pause / Menu Sheet -->
+        <div id="menu-sheet" class="modal-backdrop" hidden>
+          <div class="modal-card modal-compact">
+            <h2 class="modal-title-plain">PAUSED</h2>
+            <p class="modal-sub">Dead City Royale</p>
+            <div class="modal-actions-col">
+              <button id="btn-resume" class="btn-primary" type="button">RESUME</button>
+              <button id="btn-leave-from-menu" class="btn-secondary" type="button">LEAVE MATCH</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04-ELIMINATED-SQUAD-STILL-ALIVE (solid black backdrop) -->
+      <section id="elim-ally-screen" class="blackout-screen" hidden>
+        <article class="result-panel">
+          <div class="result-head">
+            <span class="skull-badge"><img src="./markers/Mark-Dead-Skull.png" alt="" /></span>
+            <div>
+              <h2>YOU WERE ELIMINATED</h2>
+              <p class="result-sub">Your squad is still in the fight.</p>
+            </div>
+          </div>
+          <p id="ally-killer-line" class="killer-line" hidden>ELIMINATED BY <b id="ally-killer-name"></b></p>
+          <div id="ally-actions" class="result-btn-row">
+            <button id="btn-spectate" class="btn-primary" type="button">SPECTATE SQUAD</button>
+            <button id="btn-leave-ally" class="btn-secondary" type="button">LEAVE MATCH</button>
+          </div>
+          <div id="ally-confirm" class="confirm-box" hidden>
+            <p>Leave this active squad match? Your squad is still fighting.</p>
+            <div class="result-btn-row">
+              <button id="btn-confirm-leave" class="btn-danger" type="button">CONFIRM LEAVE</button>
+              <button id="btn-cancel-leave" class="btn-secondary" type="button">STAY</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 05-SQUAD-ELIMINATED / VICTORY (solid black backdrop) -->
+      <section id="results" class="blackout-screen" hidden>
+        <article class="result-panel result-panel-wide">
+          <div class="result-head">
+            <span id="final-badge" class="skull-badge"><img src="./markers/Mark-Dead-Skull.png" alt="" /></span>
+            <div>
+              <h2 id="final-title">SQUAD ELIMINATED</h2>
+              <p id="final-subtitle" class="result-sub">ACIDWORKS &nbsp;/&nbsp; MATCH RESULT</p>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card">
+              <b id="stat-placement">#3</b>
+              <span>PLACEMENT</span>
+            </div>
+            <div class="stat-card">
+              <b id="stat-kills">0</b>
+              <span>SQUAD KILLS</span>
+            </div>
+            <div class="stat-card">
+              <b id="stat-survived">0:00</b>
+              <span>SURVIVED</span>
+            </div>
+          </div>
+          <p id="final-killer-line" class="killer-line" hidden>ELIMINATED BY <b id="final-killer-name"></b></p>
+          <div class="result-btn-row">
+            <button id="btn-again" class="btn-primary" type="button">PLAY AGAIN</button>
+            <button id="btn-lobby" class="btn-secondary" type="button">LOBBY</button>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>

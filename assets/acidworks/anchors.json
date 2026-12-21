@@ -1,0 +1,26 @@
+{
+  "luma": {
+    "noseX": 0.2846,
+    "noseY": -0.0098
+  },
+  "bulwark": {
+    "noseX": 0.2453,
+    "noseY": -0.0291
+  },
+  "switch": {
+    "noseX": 0.2586,
+    "noseY": -0.0241
+  },
+  "moor": {
+    "noseX": 0.2163,
+    "noseY": -0.0564
+  },
+  "patch": {
+    "noseX": 0.3633,
+    "noseY": -0.0293
+  },
+  "skip": {
+    "noseX": 0.2922,
+    "noseY": -0.0085
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dead City Royale",
+  "short_name": "Dead City",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "start_url": "./",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
