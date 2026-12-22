@@ -14,8 +14,8 @@
     <title>Dead City Royale</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-C4EVgpcp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DqYT1EWi.css">
+    <script type="module" crossorigin src="./assets/index-B0eZ7qvq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-U8XZHZPP.css">
   </head>
   <body>
     <div id="app">
@@ -25,9 +25,14 @@
       <!-- LOBBY: Fighter Scene Menus -->
       <section id="lobby" aria-label="Dead City Royale Main Menu"></section>
 
-      <!-- ZOMBIE CO-OP OPENING LOADING SCREEN (supplied key art) -->
+      <!-- ZOMBIE CO-OP OPENING LOADING SCREEN (supplied opening PNG, aspect ratio preserved) -->
       <section id="zombie-loading" class="zombie-loading-screen" hidden aria-label="Loading Zombie Co-op">
-        <img class="zombie-loading-art" src="./assets/zombie-coop/loading-keyart.webp" alt="Dead City Royale: Zombie Co-op" />
+        <img id="zombie-loading-art" class="zombie-loading-art" alt="Dead City Royale: Zombie Co-op" />
+        <div id="zombie-loading-fallback" class="zombie-loading-fallback" hidden>
+          <span class="zombie-fallback-eyebrow">DEAD CITY ROYALE</span>
+          <h1>ZOMBIE CO-OP</h1>
+          <p>3-PLAYER TRIO SURVIVAL · 10 WAVES</p>
+        </div>
         <div class="zombie-loading-bar">
           <div class="zombie-loading-meta">
             <span class="zombie-loading-tag">ZOMBIE CO-OP · 3-PLAYER TRIO</span>
@@ -37,29 +42,20 @@
         </div>
       </section>
 
-      <!-- ZOMBIE CO-OP WAVE BRIEFING (exact 3-second incoming wave deck) -->
-      <section id="wave-briefing" class="wave-briefing-screen" hidden aria-label="Incoming Wave Briefing">
+      <!-- ZOMBIE CO-OP WAVE BRIEFING (arena-specific live card layout, 3 seconds) -->
+      <section id="wave-briefing" class="wave-briefing-screen" data-map="haunted_hollow" hidden aria-label="Incoming Wave Briefing">
+        <div id="wb-bg" class="wb-bg" aria-hidden="true"></div>
+        <div class="wb-bg-shade" aria-hidden="true"></div>
         <div class="wb-shell">
           <header class="wb-head">
-            <div class="wb-title-group">
-              <span id="wb-map-pill" class="wb-map-pill">ACIDWORKS</span>
-              <h2 id="wb-wave-title">WAVE 01 / 10</h2>
-              <span id="wb-diff-pill" class="wb-diff-pill">EASY</span>
-            </div>
-            <div class="wb-meta-right">
-              <div class="wb-total-box">
-                <b id="wb-total-count">12</b>
-                <span>HOSTILES</span>
-              </div>
-              <div class="wb-timer-box">
-                <b id="wb-countdown">3</b>
-                <span>INCOMING</span>
-              </div>
-            </div>
+            <div class="wb-brand"><span class="wb-rule" aria-hidden="true"></span><span>DEAD CITY ROYALE</span><span class="wb-rule wb-rule-r" aria-hidden="true"></span></div>
+            <h2 class="wb-title"><span>WAVE</span> <b id="wb-wave-num">01</b></h2>
+            <div class="wb-arena"><span class="wb-rule" aria-hidden="true"></span><span id="wb-map-pill">HAUNTED HOLLOW</span><span class="wb-slash">/</span><span id="wb-diff-pill">EASY</span><span class="wb-rule wb-rule-r" aria-hidden="true"></span></div>
           </header>
-          <div id="wb-cards" class="wb-cards"></div>
-          <footer class="wb-foot">
-            <span>15s RESUPPLY FOLLOWS BRIEFING — LOOT &amp; POSITION BEFORE COMBAT</span>
+          <div id="wb-cards" class="wb-cards" data-count="1"></div>
+          <footer class="wb-timer">
+            <div class="wb-timer-text"><span>NEXT WAVE IN</span> <b id="wb-countdown">00:03</b></div>
+            <div class="wb-timer-track" aria-hidden="true"><div id="wb-timer-fill" class="wb-timer-fill"></div></div>
           </footer>
         </div>
       </section>
@@ -101,7 +97,11 @@
           <b id="coop-banner-title">RESUPPLY · 15s</b>
           <span id="coop-banner-sub">LOOT &amp; PREPARE — NO ZOMBIES SPAWNING</span>
         </div>
-        <button id="btn-sentry" class="coop-sentry-btn" type="button" hidden>ACTIVATE SENTRY</button>
+        <div id="coop-core-pill" class="coop-core-pill" hidden>
+          <span class="coop-core-dot" aria-hidden="true"></span>
+          <span id="coop-core-text">POWER CORE ×1</span>
+        </div>
+        <button id="btn-sentry" class="coop-sentry-btn" type="button" hidden>ACTIVATE SENTRY · 1 CORE</button>
 
         <div id="hero-status" class="hero-status">
           <div class="hero-status-top">
