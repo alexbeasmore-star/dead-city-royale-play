@@ -14,8 +14,8 @@
     <title>Dead City Royale</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-DYk_BoG1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CY7K6-BH.css">
+    <script type="module" crossorigin src="./assets/index-C4EVgpcp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DqYT1EWi.css">
   </head>
   <body>
     <div id="app">
@@ -24,6 +24,45 @@
 
       <!-- LOBBY: Fighter Scene Menus -->
       <section id="lobby" aria-label="Dead City Royale Main Menu"></section>
+
+      <!-- ZOMBIE CO-OP OPENING LOADING SCREEN (supplied key art) -->
+      <section id="zombie-loading" class="zombie-loading-screen" hidden aria-label="Loading Zombie Co-op">
+        <img class="zombie-loading-art" src="./assets/zombie-coop/loading-keyart.webp" alt="Dead City Royale: Zombie Co-op" />
+        <div class="zombie-loading-bar">
+          <div class="zombie-loading-meta">
+            <span class="zombie-loading-tag">ZOMBIE CO-OP · 3-PLAYER TRIO</span>
+            <b id="zombie-loading-map">LOADING ACIDWORKS…</b>
+          </div>
+          <span class="zombie-loading-pulse">PREPARING ARENA</span>
+        </div>
+      </section>
+
+      <!-- ZOMBIE CO-OP WAVE BRIEFING (exact 3-second incoming wave deck) -->
+      <section id="wave-briefing" class="wave-briefing-screen" hidden aria-label="Incoming Wave Briefing">
+        <div class="wb-shell">
+          <header class="wb-head">
+            <div class="wb-title-group">
+              <span id="wb-map-pill" class="wb-map-pill">ACIDWORKS</span>
+              <h2 id="wb-wave-title">WAVE 01 / 10</h2>
+              <span id="wb-diff-pill" class="wb-diff-pill">EASY</span>
+            </div>
+            <div class="wb-meta-right">
+              <div class="wb-total-box">
+                <b id="wb-total-count">12</b>
+                <span>HOSTILES</span>
+              </div>
+              <div class="wb-timer-box">
+                <b id="wb-countdown">3</b>
+                <span>INCOMING</span>
+              </div>
+            </div>
+          </header>
+          <div id="wb-cards" class="wb-cards"></div>
+          <footer class="wb-foot">
+            <span>15s RESUPPLY FOLLOWS BRIEFING — LOOT &amp; POSITION BEFORE COMBAT</span>
+          </footer>
+        </div>
+      </section>
 
       <!-- 02-DEPLOYMENT: Squad cards + selected map + single countdown -->
       <section id="deployment" hidden>
@@ -45,9 +84,9 @@
       <!-- 01-MATCH-HUD & 03-DOWNED & SPECTATE -->
       <div id="hud" hidden>
         <div id="match-info" class="hud-pill">
-          <div class="hud-stat"><b id="match-alive">15</b><span>ALIVE</span></div>
-          <div class="hud-stat"><b id="match-squads">5</b><span>SQUADS</span></div>
-          <div class="hud-stat"><b id="match-kills">0</b><span>KILLS</span></div>
+          <div class="hud-stat"><b id="match-alive">15</b><span id="match-alive-lbl">ALIVE</span></div>
+          <div class="hud-stat"><b id="match-squads">5</b><span id="match-squads-lbl">SQUADS</span></div>
+          <div class="hud-stat"><b id="match-kills">0</b><span id="match-kills-lbl">KILLS</span></div>
         </div>
 
         <button id="btn-menu" class="hud-menu-btn" type="button">MENU</button>
@@ -58,6 +97,11 @@
         </div>
 
         <div id="zone-warn" hidden>OUTSIDE THE SAFE ZONE</div>
+        <div id="coop-phase-banner" class="coop-phase-banner" hidden>
+          <b id="coop-banner-title">RESUPPLY · 15s</b>
+          <span id="coop-banner-sub">LOOT &amp; PREPARE — NO ZOMBIES SPAWNING</span>
+        </div>
+        <button id="btn-sentry" class="coop-sentry-btn" type="button" hidden>ACTIVATE SENTRY</button>
 
         <div id="hero-status" class="hero-status">
           <div class="hero-status-top">
@@ -206,15 +250,15 @@
           <div class="stat-grid">
             <div class="stat-card">
               <b id="stat-placement">#3</b>
-              <span>PLACEMENT</span>
+              <span id="stat-placement-lbl">PLACEMENT</span>
             </div>
             <div class="stat-card">
               <b id="stat-kills">0</b>
-              <span>SQUAD KILLS</span>
+              <span id="stat-kills-lbl">SQUAD KILLS</span>
             </div>
             <div class="stat-card">
               <b id="stat-survived">0:00</b>
-              <span>SURVIVED</span>
+              <span id="stat-survived-lbl">SURVIVED</span>
             </div>
           </div>
           <div id="results-rp" class="rp-breakdown" hidden></div>
