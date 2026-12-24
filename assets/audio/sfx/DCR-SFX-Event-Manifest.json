@@ -1,0 +1,4729 @@
+{
+  "version": "2.0-recorded",
+  "title": "Dead City Royale \u2013 Recorded Foley and grounded SFX",
+  "sampleRateHz": 44100,
+  "channels": 1,
+  "source": "License-verified third-party recordings and CC0/CC BY 3.0 licensed game sound effects; cuts, fades, modest pitch variation and mixed layers. No synthesized oscillators.",
+  "defaultBusGainsDb": {
+    "master": -2,
+    "combat": -4,
+    "foley": -7,
+    "zombies": -5,
+    "ability": -5,
+    "interface": -6
+  },
+  "events": {
+    "combat.sidearm_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/sidearm_fire_01.wav",
+          "aac": "combat/sidearm_fire_01.m4a",
+          "durationMs": 148,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -26.14,
+          "sources": [
+            {
+              "file": "spades/Rifle-Fire1.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (A_42P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/Fire1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.86
+        },
+        {
+          "wav": "combat/sidearm_fire_02.wav",
+          "aac": "combat/sidearm_fire_02.m4a",
+          "durationMs": 367,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.52,
+          "sources": [
+            {
+              "file": "spades/Rifle-FireLocal.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (B_16P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/FireLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.92
+        }
+      ]
+    },
+    "combat.smg_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/smg_fire_01.wav",
+          "aac": "combat/smg_fire_01.m4a",
+          "durationMs": 368,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.76,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local1.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.95
+        },
+        {
+          "wav": "combat/smg_fire_02.wav",
+          "aac": "combat/smg_fire_02.m4a",
+          "durationMs": 353,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -29.44,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local2.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local2.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.4
+        },
+        {
+          "wav": "combat/smg_fire_03.wav",
+          "aac": "combat/smg_fire_03.m4a",
+          "durationMs": 366,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -30.67,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local3.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local3.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.19
+        }
+      ]
+    },
+    "combat.carbine_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/carbine_fire_01.wav",
+          "aac": "combat/carbine_fire_01.m4a",
+          "durationMs": 912,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -32.45,
+          "sources": [
+            {
+              "file": "spades/SMG-FireStereo.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AR-15/D_24P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/FireStereo.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.04
+        },
+        {
+          "wav": "combat/carbine_fire_02.wav",
+          "aac": "combat/carbine_fire_02.m4a",
+          "durationMs": 366,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -29.01,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local4.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local4.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.8
+        }
+      ]
+    },
+    "combat.scatter_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/scatter_fire_01.wav",
+          "aac": "combat/scatter_fire_01.m4a",
+          "durationMs": 912,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -21.62,
+          "sources": [
+            {
+              "file": "spades/Shotgun-FireLocal.opus",
+              "creator": "Mike Koenig (Soundbible)",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/shotgun-shoot-reload",
+              "source_detail": "<https://opengameart.org/content/shotgun-shoot-reload> (10 Guage Shotgun)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Shotgun/FireLocal.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.07
+        }
+      ]
+    },
+    "combat.marksman_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/marksman_fire_01.wav",
+          "aac": "combat/marksman_fire_01.m4a",
+          "durationMs": 367,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.52,
+          "sources": [
+            {
+              "file": "spades/Rifle-FireLocal.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (B_16P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/FireLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.92
+        },
+        {
+          "wav": "combat/marksman_fire_02.wav",
+          "aac": "combat/marksman_fire_02.m4a",
+          "durationMs": 148,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -26.14,
+          "sources": [
+            {
+              "file": "spades/Rifle-Fire1.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (A_42P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/Fire1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.86
+        }
+      ]
+    },
+    "combat.heavy_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/heavy_fire_01.wav",
+          "aac": "combat/heavy_fire_01.m4a",
+          "durationMs": 912,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -21.62,
+          "sources": [
+            {
+              "file": "spades/Shotgun-FireLocal.opus",
+              "creator": "Mike Koenig (Soundbible)",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/shotgun-shoot-reload",
+              "source_detail": "<https://opengameart.org/content/shotgun-shoot-reload> (10 Guage Shotgun)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Shotgun/FireLocal.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.07
+        },
+        {
+          "wav": "combat/heavy_fire_02.wav",
+          "aac": "combat/heavy_fire_02.m4a",
+          "durationMs": 367,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.52,
+          "sources": [
+            {
+              "file": "spades/Rifle-FireLocal.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (B_16P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/FireLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.92
+        }
+      ]
+    },
+    "combat.plasma_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/plasma_fire_01.wav",
+          "aac": "combat/plasma_fire_01.m4a",
+          "durationMs": 254,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -27.18,
+          "sources": [
+            {
+              "file": "spades/Rifle-Fire1.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (A_42P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/Fire1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.75,
+              "playback_rate": 0.94
+            },
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.012,
+              "relative_gain": 0.38,
+              "playback_rate": 1.03
+            }
+          ],
+          "decodedAacPeakDbfs": -7.12
+        },
+        {
+          "wav": "combat/plasma_fire_02.wav",
+          "aac": "combat/plasma_fire_02.m4a",
+          "durationMs": 376,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -27.08,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local4.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local4.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.75,
+              "playback_rate": 0.94
+            },
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.012,
+              "relative_gain": 0.38,
+              "playback_rate": 1.03
+            }
+          ],
+          "decodedAacPeakDbfs": -6.06
+        }
+      ]
+    },
+    "combat.pulse_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/pulse_fire_01.wav",
+          "aac": "combat/pulse_fire_01.m4a",
+          "durationMs": 372,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -27.51,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local2.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local2.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.75,
+              "playback_rate": 0.94
+            },
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.012,
+              "relative_gain": 0.38,
+              "playback_rate": 1.03
+            }
+          ],
+          "decodedAacPeakDbfs": -7.4
+        },
+        {
+          "wav": "combat/pulse_fire_02.wav",
+          "aac": "combat/pulse_fire_02.m4a",
+          "durationMs": 375,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.55,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local3.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local3.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.75,
+              "playback_rate": 0.94
+            },
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.012,
+              "relative_gain": 0.38,
+              "playback_rate": 1.03
+            }
+          ],
+          "decodedAacPeakDbfs": -7.83
+        }
+      ]
+    },
+    "combat.sentry_fire": {
+      "bus": "combat",
+      "priority": 80,
+      "maxInstances": 5,
+      "gainDb": -4,
+      "description": "Arcade firing transient; trigger on accepted game shot, not held trigger polling.",
+      "variants": [
+        {
+          "wav": "combat/sentry_fire_01.wav",
+          "aac": "combat/sentry_fire_01.m4a",
+          "durationMs": 368,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -28.76,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local1.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.95
+        },
+        {
+          "wav": "combat/sentry_fire_02.wav",
+          "aac": "combat/sentry_fire_02.m4a",
+          "durationMs": 366,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -29.01,
+          "sources": [
+            {
+              "file": "spades/SMG-V2Local4.opus",
+              "creator": "Ben Jaszczak, et al.",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/the-free-firearm-sound-library",
+              "source_detail": "<https://opengameart.org/content/the-free-firearm-sound-library> (AK-47/C_28P)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/V2Local4.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.8
+        }
+      ]
+    },
+    "combat.sidearm_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/sidearm_reload_01.wav",
+          "aac": "combat/sidearm_reload_01.m4a",
+          "durationMs": 1270,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -34.42,
+          "sources": [
+            {
+              "file": "spades/Rifle-ReloadLocal.opus",
+              "creator": "zer0_sol",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/handgun-reload-sound-effect",
+              "source_detail": "<https://opengameart.org/content/handgun-reload-sound-effect>",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/ReloadLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.69
+        },
+        {
+          "wav": "combat/sidearm_reload_02.wav",
+          "aac": "combat/sidearm_reload_02.m4a",
+          "durationMs": 308,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -29.39,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.26
+        }
+      ]
+    },
+    "combat.smg_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/smg_reload_01.wav",
+          "aac": "combat/smg_reload_01.m4a",
+          "durationMs": 1512,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -37.53,
+          "sources": [
+            {
+              "file": "spades/SMG-ReloadLocal.opus",
+              "creator": "LFA",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/equipment-clicks-iii",
+              "source_detail": "<https://opengameart.org/content/equipment-clicks-iii>",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/ReloadLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -10.73
+        },
+        {
+          "wav": "combat/smg_reload_02.wav",
+          "aac": "combat/smg_reload_02.m4a",
+          "durationMs": 371,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -33.07,
+          "sources": [
+            {
+              "file": "spades/SMG-RaiseLocal.opus",
+              "creator": "LFA",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/equipment-clicks-iii",
+              "source_detail": "<https://opengameart.org/content/equipment-clicks-iii>",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/SMG/RaiseLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.04
+        }
+      ]
+    },
+    "combat.carbine_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/carbine_reload_01.wav",
+          "aac": "combat/carbine_reload_01.m4a",
+          "durationMs": 1270,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -34.42,
+          "sources": [
+            {
+              "file": "spades/Rifle-ReloadLocal.opus",
+              "creator": "zer0_sol",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/handgun-reload-sound-effect",
+              "source_detail": "<https://opengameart.org/content/handgun-reload-sound-effect>",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Rifle/ReloadLocal.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.69
+        },
+        {
+          "wav": "combat/carbine_reload_02.wav",
+          "aac": "combat/carbine_reload_02.m4a",
+          "durationMs": 346,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -29.28,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.41
+        }
+      ]
+    },
+    "combat.scatter_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/scatter_reload_01.wav",
+          "aac": "combat/scatter_reload_01.m4a",
+          "durationMs": 926,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -34.47,
+          "sources": [
+            {
+              "file": "spades/Shotgun-ReloadLocal.opus",
+              "creator": "Mike Koenig (Soundbible)",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/shotgun-shoot-reload",
+              "source_detail": "<https://opengameart.org/content/shotgun-shoot-reload> (Pump Shotgun)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Shotgun/ReloadLocal.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -10.82
+        },
+        {
+          "wav": "combat/scatter_reload_02.wav",
+          "aac": "combat/scatter_reload_02.m4a",
+          "durationMs": 1127,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -35.95,
+          "sources": [
+            {
+              "file": "spades/Shotgun-CockLocal.opus",
+              "creator": "Mike Koenig (Soundbible)",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/shotgun-shoot-reload",
+              "source_detail": "<https://opengameart.org/content/shotgun-shoot-reload> (Chambering A Round)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Shotgun/CockLocal.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.88
+        }
+      ]
+    },
+    "combat.marksman_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/marksman_reload_01.wav",
+          "aac": "combat/marksman_reload_01.m4a",
+          "durationMs": 387,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -26.59,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.57
+        },
+        {
+          "wav": "combat/marksman_reload_02.wav",
+          "aac": "combat/marksman_reload_02.m4a",
+          "durationMs": 396,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -26.35,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.08
+        }
+      ]
+    },
+    "combat.heavy_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/heavy_reload_01.wav",
+          "aac": "combat/heavy_reload_01.m4a",
+          "durationMs": 437,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -25.32,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -10.6
+        },
+        {
+          "wav": "combat/heavy_reload_02.wav",
+          "aac": "combat/heavy_reload_02.m4a",
+          "durationMs": 382,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -28.95,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 6,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.75
+        }
+      ]
+    },
+    "combat.energy_reload": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Manual reload feedback; animation audio only; do not change weapon timing.",
+      "variants": [
+        {
+          "wav": "combat/energy_reload_01.wav",
+          "aac": "combat/energy_reload_01.m4a",
+          "durationMs": 481,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -31.43,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 7,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.27
+        },
+        {
+          "wav": "combat/energy_reload_02.wav",
+          "aac": "combat/energy_reload_02.m4a",
+          "durationMs": 350,
+          "peakDbfs": -11.0,
+          "rmsDbfs": -30.45,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.26
+        }
+      ]
+    },
+    "combat.empty": {
+      "bus": "combat",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -8,
+      "description": "Attempted shot at zero magazine; rate-limit.",
+      "variants": [
+        {
+          "wav": "combat/empty_01.wav",
+          "aac": "combat/empty_01.m4a",
+          "durationMs": 256,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -33.38,
+          "sources": [
+            {
+              "file": "spades/DryFire.opus",
+              "creator": "rubberduck",
+              "license": "CC0",
+              "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+              "source_detail": "<https://opengameart.org/content/100-cc0-metal-and-wood-sfx> (misc_17)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/DryFire.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -15.05
+        },
+        {
+          "wav": "combat/empty_02.wav",
+          "aac": "combat/empty_02.m4a",
+          "durationMs": 282,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -37.33,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 7,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.85
+        }
+      ]
+    },
+    "combat.hit_flesh": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_flesh_01.wav",
+          "aac": "combat/hit_flesh_01.m4a",
+          "durationMs": 363,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -28.01,
+          "sources": [
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.59
+        },
+        {
+          "wav": "combat/hit_flesh_02.wav",
+          "aac": "combat/hit_flesh_02.m4a",
+          "durationMs": 375,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -27.42,
+          "sources": [
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.91
+        },
+        {
+          "wav": "combat/hit_flesh_03.wav",
+          "aac": "combat/hit_flesh_03.m4a",
+          "durationMs": 586,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -25.2,
+          "sources": [
+            {
+              "file": "spades/Impacts-Flesh1.opus",
+              "creator": "magnuswaker",
+              "license": "CC0",
+              "source": "https://freesound.org/people/magnuswaker/sounds/522091/",
+              "source_detail": "<https://freesound.org/people/magnuswaker/sounds/522091/>",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Impacts/Flesh1.opus",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -3.71
+        }
+      ]
+    },
+    "combat.hit_armour": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_armour_01.wav",
+          "aac": "combat/hit_armour_01.m4a",
+          "durationMs": 177,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -26.62,
+          "sources": [
+            {
+              "file": "kenney/impactMetal_heavy_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_heavy_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.06
+        },
+        {
+          "wav": "combat/hit_armour_02.wav",
+          "aac": "combat/hit_armour_02.m4a",
+          "durationMs": 369,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -29.27,
+          "sources": [
+            {
+              "file": "kenney/impactMetal_heavy_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_heavy_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.0
+        },
+        {
+          "wav": "combat/hit_armour_03.wav",
+          "aac": "combat/hit_armour_03.m4a",
+          "durationMs": 127,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -25.18,
+          "sources": [
+            {
+              "file": "kenney/impactMetal_heavy_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_heavy_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.9
+        }
+      ]
+    },
+    "combat.hit_shield_break": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_shield_break_01.wav",
+          "aac": "combat/hit_shield_break_01.m4a",
+          "durationMs": 293,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -28.07,
+          "sources": [
+            {
+              "file": "kenney/impactGlass_medium_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactGlass_medium_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.02
+        },
+        {
+          "wav": "combat/hit_shield_break_02.wav",
+          "aac": "combat/hit_shield_break_02.m4a",
+          "durationMs": 301,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -28.5,
+          "sources": [
+            {
+              "file": "kenney/impactGlass_medium_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactGlass_medium_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.0
+        }
+      ]
+    },
+    "combat.hit_wall": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_wall_01.wav",
+          "aac": "combat/hit_wall_01.m4a",
+          "durationMs": 247,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -27.06,
+          "sources": [
+            {
+              "file": "kenney/impactWood_heavy_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactWood_heavy_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.73
+        },
+        {
+          "wav": "combat/hit_wall_02.wav",
+          "aac": "combat/hit_wall_02.m4a",
+          "durationMs": 247,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -27.34,
+          "sources": [
+            {
+              "file": "kenney/impactWood_heavy_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactWood_heavy_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.63
+        },
+        {
+          "wav": "combat/hit_wall_03.wav",
+          "aac": "combat/hit_wall_03.m4a",
+          "durationMs": 323,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -27.44,
+          "sources": [
+            {
+              "file": "kenney/impactWood_heavy_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactWood_heavy_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.91
+        }
+      ]
+    },
+    "combat.hit_acid": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_acid_01.wav",
+          "aac": "combat/hit_acid_01.m4a",
+          "durationMs": 762,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -29.49,
+          "sources": [
+            {
+              "file": "warsong/foley - potion failure.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.32
+        },
+        {
+          "wav": "combat/hit_acid_02.wav",
+          "aac": "combat/hit_acid_02.m4a",
+          "durationMs": 313,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -27.43,
+          "sources": [
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.99
+        }
+      ]
+    },
+    "combat.hit_explosive": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_explosive_01.wav",
+          "aac": "combat/hit_explosive_01.m4a",
+          "durationMs": 1367,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -26.35,
+          "sources": [
+            {
+              "file": "spades/Grenade-Explode1.opus",
+              "creator": "Michel Baradari",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/2-high-quality-explosions",
+              "source_detail": "<https://opengameart.org/content/2-high-quality-explosions> (explodemini)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Grenade/Explode1.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -6.83
+        },
+        {
+          "wav": "combat/hit_explosive_02.wav",
+          "aac": "combat/hit_explosive_02.m4a",
+          "durationMs": 1285,
+          "peakDbfs": -7.0,
+          "rmsDbfs": -23.79,
+          "sources": [
+            {
+              "file": "spades/Grenade-Explode2.opus",
+              "creator": "Michel Baradari",
+              "license": "CC-BY 3.0",
+              "source": "https://opengameart.org/content/2-high-quality-explosions",
+              "source_detail": "<https://opengameart.org/content/2-high-quality-explosions> (explode)",
+              "download": "https://raw.githubusercontent.com/DeathByDenim/openspades-free-pak/main/Sounds/Weapons/Grenade/Explode2.opus",
+              "license_url": "https://creativecommons.org/licenses/by/3.0/",
+              "pack_credit": "https://github.com/DeathByDenim/openspades-free-pak/blob/main/License/Credits-pak001-Free.md"
+            }
+          ],
+          "decodedAacPeakDbfs": -7.41
+        }
+      ]
+    },
+    "combat.hit_slam": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_slam_01.wav",
+          "aac": "combat/hit_slam_01.m4a",
+          "durationMs": 370,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -31.06,
+          "sources": [
+            {
+              "file": "warsong/foley - clank.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.69
+        },
+        {
+          "wav": "combat/hit_slam_02.wav",
+          "aac": "combat/hit_slam_02.m4a",
+          "durationMs": 307,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -29.37,
+          "sources": [
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.15
+        }
+      ]
+    },
+    "combat.hit_toxic": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_toxic_01.wav",
+          "aac": "combat/hit_toxic_01.m4a",
+          "durationMs": 517,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -19.63,
+          "sources": [
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -8.95
+        },
+        {
+          "wav": "combat/hit_toxic_02.wav",
+          "aac": "combat/hit_toxic_02.m4a",
+          "durationMs": 762,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -29.49,
+          "sources": [
+            {
+              "file": "warsong/foley - potion failure.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.32
+        }
+      ]
+    },
+    "combat.hit_shock": {
+      "bus": "combat",
+      "priority": 55,
+      "maxInstances": 4,
+      "gainDb": -8,
+      "description": "Accepted impact, one sound per event; distinct environmental and armour cues.",
+      "variants": [
+        {
+          "wav": "combat/hit_shock_01.wav",
+          "aac": "combat/hit_shock_01.m4a",
+          "durationMs": 234,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -33.94,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.29
+        },
+        {
+          "wav": "combat/hit_shock_02.wav",
+          "aac": "combat/hit_shock_02.m4a",
+          "durationMs": 282,
+          "peakDbfs": -9.0,
+          "rmsDbfs": -26.31,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -9.53
+        }
+      ]
+    },
+    "movement.step_concrete": {
+      "bus": "foley",
+      "priority": 60,
+      "maxInstances": 6,
+      "gainDb": -13,
+      "description": "Play per step from animation or distance, random no-repeat; obey visibility rules.",
+      "variants": [
+        {
+          "wav": "movement/step_concrete_01.wav",
+          "aac": "movement/step_concrete_01.m4a",
+          "durationMs": 116,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -31.43,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.18
+        },
+        {
+          "wav": "movement/step_concrete_02.wav",
+          "aac": "movement/step_concrete_02.m4a",
+          "durationMs": 117,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.66,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.0
+        },
+        {
+          "wav": "movement/step_concrete_03.wav",
+          "aac": "movement/step_concrete_03.m4a",
+          "durationMs": 122,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.46,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.91
+        },
+        {
+          "wav": "movement/step_concrete_04.wav",
+          "aac": "movement/step_concrete_04.m4a",
+          "durationMs": 120,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.19,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_003.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_003.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.19
+        }
+      ]
+    },
+    "movement.step_soil": {
+      "bus": "foley",
+      "priority": 60,
+      "maxInstances": 6,
+      "gainDb": -13,
+      "description": "Play per step from animation or distance, random no-repeat; obey visibility rules.",
+      "variants": [
+        {
+          "wav": "movement/step_soil_01.wav",
+          "aac": "movement/step_soil_01.m4a",
+          "durationMs": 135,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -31.66,
+          "sources": [
+            {
+              "file": "kenney/footstep_grass_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_grass_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.9
+        },
+        {
+          "wav": "movement/step_soil_02.wav",
+          "aac": "movement/step_soil_02.m4a",
+          "durationMs": 178,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.32,
+          "sources": [
+            {
+              "file": "kenney/footstep_grass_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_grass_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.45
+        },
+        {
+          "wav": "movement/step_soil_03.wav",
+          "aac": "movement/step_soil_03.m4a",
+          "durationMs": 179,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.64,
+          "sources": [
+            {
+              "file": "kenney/footstep_grass_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_grass_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.05
+        },
+        {
+          "wav": "movement/step_soil_04.wav",
+          "aac": "movement/step_soil_04.m4a",
+          "durationMs": 118,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -31.62,
+          "sources": [
+            {
+              "file": "kenney/footstep_grass_003.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_grass_003.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.05
+        }
+      ]
+    },
+    "movement.step_metal": {
+      "bus": "foley",
+      "priority": 60,
+      "maxInstances": 6,
+      "gainDb": -13,
+      "description": "Play per step from animation or distance, random no-repeat; obey visibility rules.",
+      "variants": [
+        {
+          "wav": "movement/step_metal_01.wav",
+          "aac": "movement/step_metal_01.m4a",
+          "durationMs": 229,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.76,
+          "sources": [
+            {
+              "file": "warsong/foley - footsteps 2.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.82,
+              "playback_rate": 1
+            },
+            {
+              "file": "kenney/impactTin_medium_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactTin_medium_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.018,
+              "relative_gain": 0.28,
+              "playback_rate": 1.13
+            }
+          ],
+          "decodedAacPeakDbfs": -11.61
+        },
+        {
+          "wav": "movement/step_metal_02.wav",
+          "aac": "movement/step_metal_02.m4a",
+          "durationMs": 244,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.58,
+          "sources": [
+            {
+              "file": "warsong/foley - footsteps 2.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.82,
+              "playback_rate": 1
+            },
+            {
+              "file": "kenney/impactTin_medium_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactTin_medium_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.018,
+              "relative_gain": 0.28,
+              "playback_rate": 1.13
+            }
+          ],
+          "decodedAacPeakDbfs": -10.77
+        }
+      ]
+    },
+    "movement.step_water": {
+      "bus": "foley",
+      "priority": 60,
+      "maxInstances": 6,
+      "gainDb": -13,
+      "description": "Play per step from animation or distance, random no-repeat; obey visibility rules.",
+      "variants": [
+        {
+          "wav": "movement/step_water_01.wav",
+          "aac": "movement/step_water_01.m4a",
+          "durationMs": 451,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.24,
+          "sources": [
+            {
+              "file": "warsong/foley - footsteps.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.7,
+              "playback_rate": 1
+            },
+            {
+              "file": "warsong/foley - quaff.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.035,
+              "relative_gain": 0.28,
+              "playback_rate": 1.17
+            }
+          ],
+          "decodedAacPeakDbfs": -12.07
+        },
+        {
+          "wav": "movement/step_water_02.wav",
+          "aac": "movement/step_water_02.m4a",
+          "durationMs": 451,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.51,
+          "sources": [
+            {
+              "file": "warsong/foley - footsteps.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.7,
+              "playback_rate": 1
+            },
+            {
+              "file": "warsong/foley - quaff.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.035,
+              "relative_gain": 0.28,
+              "playback_rate": 1.17
+            }
+          ],
+          "decodedAacPeakDbfs": -12.05
+        }
+      ]
+    },
+    "movement.step_robot": {
+      "bus": "foley",
+      "priority": 60,
+      "maxInstances": 6,
+      "gainDb": -13,
+      "description": "Play per step from animation or distance, random no-repeat; obey visibility rules.",
+      "variants": [
+        {
+          "wav": "movement/step_robot_01.wav",
+          "aac": "movement/step_robot_01.m4a",
+          "durationMs": 233,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -29.43,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.7,
+              "playback_rate": 0.88
+            },
+            {
+              "file": "kenney/impactMetal_light_000.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_light_000.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.023,
+              "relative_gain": 0.4,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -12.0
+        },
+        {
+          "wav": "movement/step_robot_02.wav",
+          "aac": "movement/step_robot_02.m4a",
+          "durationMs": 194,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -29.65,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.7,
+              "playback_rate": 0.88
+            },
+            {
+              "file": "kenney/impactMetal_light_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_light_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.023,
+              "relative_gain": 0.4,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -12.23
+        },
+        {
+          "wav": "movement/step_robot_03.wav",
+          "aac": "movement/step_robot_03.m4a",
+          "durationMs": 185,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -29.86,
+          "sources": [
+            {
+              "file": "kenney/footstep_concrete_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/footstep_concrete_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.7,
+              "playback_rate": 0.88
+            },
+            {
+              "file": "kenney/impactMetal_light_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactMetal_light_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.023,
+              "relative_gain": 0.4,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        }
+      ]
+    },
+    "pickup.ammo": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/ammo_01.wav",
+          "aac": "pickup/ammo_01.m4a",
+          "durationMs": 308,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -30.39,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.03
+        },
+        {
+          "wav": "pickup/ammo_02.wav",
+          "aac": "pickup/ammo_02.m4a",
+          "durationMs": 289,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -35.48,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 9,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.52
+        }
+      ]
+    },
+    "pickup.medkit": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/medkit_01.wav",
+          "aac": "pickup/medkit_01.m4a",
+          "durationMs": 246,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.42,
+          "sources": [
+            {
+              "file": "warsong/foley - clothes.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.99
+        },
+        {
+          "wav": "pickup/medkit_02.wav",
+          "aac": "pickup/medkit_02.m4a",
+          "durationMs": 230,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.86,
+          "sources": [
+            {
+              "file": "kenney/handleSmallLeather.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/handleSmallLeather.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        }
+      ]
+    },
+    "pickup.armour": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/armour_01.wav",
+          "aac": "pickup/armour_01.m4a",
+          "durationMs": 373,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.87,
+          "sources": [
+            {
+              "file": "warsong/foley - chain a.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.7
+        },
+        {
+          "wav": "pickup/armour_02.wav",
+          "aac": "pickup/armour_02.m4a",
+          "durationMs": 244,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -34.74,
+          "sources": [
+            {
+              "file": "kenney/beltHandle1.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/beltHandle1.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.67
+        }
+      ]
+    },
+    "pickup.attachment": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/attachment_01.wav",
+          "aac": "pickup/attachment_01.m4a",
+          "durationMs": 418,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.9,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.82
+        },
+        {
+          "wav": "pickup/attachment_02.wav",
+          "aac": "pickup/attachment_02.m4a",
+          "durationMs": 193,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.43,
+          "sources": [
+            {
+              "file": "kenney/metalLatch.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalLatch.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.92
+        }
+      ]
+    },
+    "pickup.core": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/core_01.wav",
+          "aac": "pickup/core_01.m4a",
+          "durationMs": 423,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -29.44,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 10,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.13
+        },
+        {
+          "wav": "pickup/core_02.wav",
+          "aac": "pickup/core_02.m4a",
+          "durationMs": 298,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.93,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 11,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.71
+        }
+      ]
+    },
+    "pickup.coins": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/coins_01.wav",
+          "aac": "pickup/coins_01.m4a",
+          "durationMs": 712,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -40.82,
+          "sources": [
+            {
+              "file": "kenney/handleCoins.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/handleCoins.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -15.8
+        },
+        {
+          "wav": "pickup/coins_02.wav",
+          "aac": "pickup/coins_02.m4a",
+          "durationMs": 337,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -34.58,
+          "sources": [
+            {
+              "file": "kenney/handleCoins2.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/handleCoins2.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.19
+        }
+      ]
+    },
+    "pickup.bolts": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/bolts_01.wav",
+          "aac": "pickup/bolts_01.m4a",
+          "durationMs": 448,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.59,
+          "sources": [
+            {
+              "file": "warsong/foley - chain b.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.86
+        },
+        {
+          "wav": "pickup/bolts_02.wav",
+          "aac": "pickup/bolts_02.m4a",
+          "durationMs": 236,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -36.27,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.25
+        }
+      ]
+    },
+    "pickup.battery": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/battery_01.wav",
+          "aac": "pickup/battery_01.m4a",
+          "durationMs": 387,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -37.3,
+          "sources": [
+            {
+              "file": "kenney/metalClick.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalClick.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.81
+        },
+        {
+          "wav": "pickup/battery_02.wav",
+          "aac": "pickup/battery_02.m4a",
+          "durationMs": 378,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.21,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 12,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.35
+        }
+      ]
+    },
+    "pickup.cards": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/cards_01.wav",
+          "aac": "pickup/cards_01.m4a",
+          "durationMs": 381,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -31.15,
+          "sources": [
+            {
+              "file": "warsong/foley - clothes.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.36
+        },
+        {
+          "wav": "pickup/cards_02.wav",
+          "aac": "pickup/cards_02.m4a",
+          "durationMs": 252,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -34.04,
+          "sources": [
+            {
+              "file": "kenney/handleSmallLeather2.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/handleSmallLeather2.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.87
+        }
+      ]
+    },
+    "pickup.generic": {
+      "bus": "interface",
+      "priority": 70,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Only after successful inventory grant, never for a rejected/full pickup.",
+      "variants": [
+        {
+          "wav": "pickup/generic_01.wav",
+          "aac": "pickup/generic_01.m4a",
+          "durationMs": 295,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.59,
+          "sources": [
+            {
+              "file": "warsong/foley - rolling sounds.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.06
+        },
+        {
+          "wav": "pickup/generic_02.wav",
+          "aac": "pickup/generic_02.m4a",
+          "durationMs": 324,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.27,
+          "sources": [
+            {
+              "file": "kenney/dropLeather.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/dropLeather.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.97
+        }
+      ]
+    },
+    "zombie.shambler_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/shambler_idle_01.wav",
+          "aac": "zombie/shambler_idle_01.m4a",
+          "durationMs": 909,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.22,
+          "sources": [
+            {
+              "file": "zombies/zombie-1.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-1.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            }
+          ],
+          "decodedAacPeakDbfs": -12.05
+        },
+        {
+          "wav": "zombie/shambler_idle_02.wav",
+          "aac": "zombie/shambler_idle_02.m4a",
+          "durationMs": 788,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.75,
+          "sources": [
+            {
+              "file": "zombies/zombie-2.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-2.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        }
+      ]
+    },
+    "zombie.shambler_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/shambler_attack_01.wav",
+          "aac": "zombie/shambler_attack_01.m4a",
+          "durationMs": 492,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.71,
+          "sources": [
+            {
+              "file": "zombies/zombie-3.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-3.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            }
+          ],
+          "decodedAacPeakDbfs": -8.08
+        },
+        {
+          "wav": "zombie/shambler_attack_02.wav",
+          "aac": "zombie/shambler_attack_02.m4a",
+          "durationMs": 832,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.7,
+          "sources": [
+            {
+              "file": "zombies/zombie-4.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-4.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            }
+          ],
+          "decodedAacPeakDbfs": -7.24
+        }
+      ]
+    },
+    "zombie.shambler_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/shambler_death_01.wav",
+          "aac": "zombie/shambler_death_01.m4a",
+          "durationMs": 546,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -20.46,
+          "sources": [
+            {
+              "file": "zombies/zombie-5.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-5.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.18
+        },
+        {
+          "wav": "zombie/shambler_death_02.wav",
+          "aac": "zombie/shambler_death_02.m4a",
+          "durationMs": 573,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.32,
+          "sources": [
+            {
+              "file": "zombies/zombie-6.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-6.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.88
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.91
+        }
+      ]
+    },
+    "zombie.skitter_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/skitter_idle_01.wav",
+          "aac": "zombie/skitter_idle_01.m4a",
+          "durationMs": 526,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -25.16,
+          "sources": [
+            {
+              "file": "zombies/zombie-7.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-7.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            }
+          ],
+          "decodedAacPeakDbfs": -11.99
+        },
+        {
+          "wav": "zombie/skitter_idle_02.wav",
+          "aac": "zombie/skitter_idle_02.m4a",
+          "durationMs": 732,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -25.76,
+          "sources": [
+            {
+              "file": "zombies/zombie-8.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-8.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            }
+          ],
+          "decodedAacPeakDbfs": -11.98
+        }
+      ]
+    },
+    "zombie.skitter_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/skitter_attack_01.wav",
+          "aac": "zombie/skitter_attack_01.m4a",
+          "durationMs": 761,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -26.52,
+          "sources": [
+            {
+              "file": "zombies/zombie-9.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-9.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            }
+          ],
+          "decodedAacPeakDbfs": -8.07
+        },
+        {
+          "wav": "zombie/skitter_attack_02.wav",
+          "aac": "zombie/skitter_attack_02.m4a",
+          "durationMs": 600,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -20.56,
+          "sources": [
+            {
+              "file": "zombies/zombie-10.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-10.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            }
+          ],
+          "decodedAacPeakDbfs": -8.02
+        }
+      ]
+    },
+    "zombie.skitter_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/skitter_death_01.wav",
+          "aac": "zombie/skitter_death_01.m4a",
+          "durationMs": 590,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -24.5,
+          "sources": [
+            {
+              "file": "zombies/zombie-11.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-11.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.04
+        },
+        {
+          "wav": "zombie/skitter_death_02.wav",
+          "aac": "zombie/skitter_death_02.m4a",
+          "durationMs": 705,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -24.23,
+          "sources": [
+            {
+              "file": "zombies/zombie-12.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-12.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.12
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.94
+        }
+      ]
+    },
+    "zombie.sludge_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/sludge_idle_01.wav",
+          "aac": "zombie/sludge_idle_01.m4a",
+          "durationMs": 908,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.91,
+          "sources": [
+            {
+              "file": "zombies/zombie-13.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-13.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -12.11
+        },
+        {
+          "wav": "zombie/sludge_idle_02.wav",
+          "aac": "zombie/sludge_idle_02.m4a",
+          "durationMs": 817,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.61,
+          "sources": [
+            {
+              "file": "zombies/zombie-14.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-14.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        }
+      ]
+    },
+    "zombie.sludge_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/sludge_attack_01.wav",
+          "aac": "zombie/sludge_attack_01.m4a",
+          "durationMs": 1046,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.39,
+          "sources": [
+            {
+              "file": "zombies/zombie-15.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-15.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -7.93
+        },
+        {
+          "wav": "zombie/sludge_attack_02.wav",
+          "aac": "zombie/sludge_attack_02.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -23.22,
+          "sources": [
+            {
+              "file": "zombies/zombie-16.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-16.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -8.07
+        }
+      ]
+    },
+    "zombie.sludge_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/sludge_death_01.wav",
+          "aac": "zombie/sludge_death_01.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -22.85,
+          "sources": [
+            {
+              "file": "zombies/zombie-17.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-17.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.93
+        },
+        {
+          "wav": "zombie/sludge_death_02.wav",
+          "aac": "zombie/sludge_death_02.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -22.25,
+          "sources": [
+            {
+              "file": "zombies/zombie-18.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-18.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.96
+        }
+      ]
+    },
+    "zombie.scrapback_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/scrapback_idle_01.wav",
+          "aac": "zombie/scrapback_idle_01.m4a",
+          "durationMs": 1302,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.52,
+          "sources": [
+            {
+              "file": "zombies/zombie-19.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-19.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            }
+          ],
+          "decodedAacPeakDbfs": -12.03
+        },
+        {
+          "wav": "zombie/scrapback_idle_02.wav",
+          "aac": "zombie/scrapback_idle_02.m4a",
+          "durationMs": 1292,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.53,
+          "sources": [
+            {
+              "file": "zombies/zombie-20.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-20.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            }
+          ],
+          "decodedAacPeakDbfs": -12.27
+        }
+      ]
+    },
+    "zombie.scrapback_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/scrapback_attack_01.wav",
+          "aac": "zombie/scrapback_attack_01.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -20.54,
+          "sources": [
+            {
+              "file": "zombies/zombie-21.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-21.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            }
+          ],
+          "decodedAacPeakDbfs": -8.09
+        },
+        {
+          "wav": "zombie/scrapback_attack_02.wav",
+          "aac": "zombie/scrapback_attack_02.m4a",
+          "durationMs": 879,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -25.66,
+          "sources": [
+            {
+              "file": "zombies/zombie-22.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-22.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            }
+          ],
+          "decodedAacPeakDbfs": -7.99
+        }
+      ]
+    },
+    "zombie.scrapback_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/scrapback_death_01.wav",
+          "aac": "zombie/scrapback_death_01.m4a",
+          "durationMs": 1038,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -25.45,
+          "sources": [
+            {
+              "file": "zombies/zombie-23.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-23.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.01
+        },
+        {
+          "wav": "zombie/scrapback_death_02.wav",
+          "aac": "zombie/scrapback_death_02.m4a",
+          "durationMs": 527,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -23.13,
+          "sources": [
+            {
+              "file": "zombies/zombie-24.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-24.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.72
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.1
+        }
+      ]
+    },
+    "zombie.rattlejaw_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/rattlejaw_idle_01.wav",
+          "aac": "zombie/rattlejaw_idle_01.m4a",
+          "durationMs": 758,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -25.72,
+          "sources": [
+            {
+              "file": "zombies/zombie-8.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-8.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            }
+          ],
+          "decodedAacPeakDbfs": -12.16
+        },
+        {
+          "wav": "zombie/rattlejaw_idle_02.wav",
+          "aac": "zombie/rattlejaw_idle_02.m4a",
+          "durationMs": 730,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.26,
+          "sources": [
+            {
+              "file": "zombies/zombie-12.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-12.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            }
+          ],
+          "decodedAacPeakDbfs": -12.13
+        }
+      ]
+    },
+    "zombie.rattlejaw_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/rattlejaw_attack_01.wav",
+          "aac": "zombie/rattlejaw_attack_01.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -24.14,
+          "sources": [
+            {
+              "file": "zombies/zombie-16.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-16.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            }
+          ],
+          "decodedAacPeakDbfs": -8.01
+        },
+        {
+          "wav": "zombie/rattlejaw_attack_02.wav",
+          "aac": "zombie/rattlejaw_attack_02.m4a",
+          "durationMs": 1016,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -22.41,
+          "sources": [
+            {
+              "file": "zombies/zombie-18.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-18.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            }
+          ],
+          "decodedAacPeakDbfs": -7.9
+        }
+      ]
+    },
+    "zombie.rattlejaw_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/rattlejaw_death_01.wav",
+          "aac": "zombie/rattlejaw_death_01.m4a",
+          "durationMs": 872,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -23.86,
+          "sources": [
+            {
+              "file": "zombies/zombie-20.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-20.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.2
+        },
+        {
+          "wav": "zombie/rattlejaw_death_02.wav",
+          "aac": "zombie/rattlejaw_death_02.m4a",
+          "durationMs": 527,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -25.39,
+          "sources": [
+            {
+              "file": "zombies/zombie-24.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-24.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 1.08
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.03
+        }
+      ]
+    },
+    "zombie.gratecrawler_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/gratecrawler_idle_01.wav",
+          "aac": "zombie/gratecrawler_idle_01.m4a",
+          "durationMs": 445,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -25.8,
+          "sources": [
+            {
+              "file": "zombies/zombie-3.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-3.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        },
+        {
+          "wav": "zombie/gratecrawler_idle_02.wav",
+          "aac": "zombie/gratecrawler_idle_02.m4a",
+          "durationMs": 862,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -30.44,
+          "sources": [
+            {
+              "file": "zombies/zombie-9.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-9.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            }
+          ],
+          "decodedAacPeakDbfs": -11.9
+        }
+      ]
+    },
+    "zombie.gratecrawler_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/gratecrawler_attack_01.wav",
+          "aac": "zombie/gratecrawler_attack_01.m4a",
+          "durationMs": 517,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -23.38,
+          "sources": [
+            {
+              "file": "zombies/zombie-11.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-11.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            }
+          ],
+          "decodedAacPeakDbfs": -8.11
+        },
+        {
+          "wav": "zombie/gratecrawler_attack_02.wav",
+          "aac": "zombie/gratecrawler_attack_02.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -22.06,
+          "sources": [
+            {
+              "file": "zombies/zombie-17.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-17.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            }
+          ],
+          "decodedAacPeakDbfs": -7.95
+        }
+      ]
+    },
+    "zombie.gratecrawler_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/gratecrawler_death_01.wav",
+          "aac": "zombie/gratecrawler_death_01.m4a",
+          "durationMs": 544,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.23,
+          "sources": [
+            {
+              "file": "zombies/zombie-5.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-5.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.93
+        },
+        {
+          "wav": "zombie/gratecrawler_death_02.wav",
+          "aac": "zombie/gratecrawler_death_02.m4a",
+          "durationMs": 862,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -22.23,
+          "sources": [
+            {
+              "file": "zombies/zombie-15.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-15.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.98
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.34
+        }
+      ]
+    },
+    "zombie.burstgut_idle": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -11,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/burstgut_idle_01.wav",
+          "aac": "zombie/burstgut_idle_01.m4a",
+          "durationMs": 824,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.74,
+          "sources": [
+            {
+              "file": "zombies/zombie-2.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-2.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -11.98
+        },
+        {
+          "wav": "zombie/burstgut_idle_02.wav",
+          "aac": "zombie/burstgut_idle_02.m4a",
+          "durationMs": 780,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.67,
+          "sources": [
+            {
+              "file": "zombies/zombie-14.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-14.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -12.09
+        }
+      ]
+    },
+    "zombie.burstgut_attack": {
+      "bus": "zombies",
+      "priority": 70,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/burstgut_attack_01.wav",
+          "aac": "zombie/burstgut_attack_01.m4a",
+          "durationMs": 870,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.06,
+          "sources": [
+            {
+              "file": "zombies/zombie-4.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-4.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -5.51
+        },
+        {
+          "wav": "zombie/burstgut_attack_02.wav",
+          "aac": "zombie/burstgut_attack_02.m4a",
+          "durationMs": 1112,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -23.0,
+          "sources": [
+            {
+              "file": "zombies/zombie-16.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-16.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            }
+          ],
+          "decodedAacPeakDbfs": -7.95
+        }
+      ]
+    },
+    "zombie.burstgut_death": {
+      "bus": "zombies",
+      "priority": 45,
+      "maxInstances": 4,
+      "gainDb": -7,
+      "description": "Synthetic monster vocalization; spatial with distance and occlusion.",
+      "variants": [
+        {
+          "wav": "zombie/burstgut_death_01.wav",
+          "aac": "zombie/burstgut_death_01.m4a",
+          "durationMs": 591,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -21.36,
+          "sources": [
+            {
+              "file": "zombies/zombie-6.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-6.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -7.92
+        },
+        {
+          "wav": "zombie/burstgut_death_02.wav",
+          "aac": "zombie/burstgut_death_02.m4a",
+          "durationMs": 761,
+          "peakDbfs": -8.0,
+          "rmsDbfs": -25.33,
+          "sources": [
+            {
+              "file": "zombies/zombie-22.wav",
+              "creator": "artisticdude",
+              "license": "CC0 1.0",
+              "source": "https://opengameart.org/content/zombies-sound-pack",
+              "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/oga-zombies/zombies/zombie-22.wav",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 1,
+              "playback_rate": 0.84
+            },
+            {
+              "file": "warsong/foley - gurgles.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.08,
+              "relative_gain": 0.33,
+              "playback_rate": 0.8
+            },
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.24,
+              "relative_gain": 0.24,
+              "playback_rate": 0.9
+            }
+          ],
+          "decodedAacPeakDbfs": -8.09
+        }
+      ]
+    },
+    "ability.dash": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/dash_01.wav",
+          "aac": "ability/dash_01.m4a",
+          "durationMs": 171,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.83,
+          "sources": [
+            {
+              "file": "warsong/foley - swishes.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.26
+        }
+      ]
+    },
+    "ability.shield": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/shield_01.wav",
+          "aac": "ability/shield_01.m4a",
+          "durationMs": 727,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -35.41,
+          "sources": [
+            {
+              "file": "warsong/foley - chain a.wav",
+              "segment": 6,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.4
+        },
+        {
+          "wav": "ability/shield_02.wav",
+          "aac": "ability/shield_02.m4a",
+          "durationMs": 366,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.2,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.27
+        }
+      ]
+    },
+    "ability.overdrive": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/overdrive_01.wav",
+          "aac": "ability/overdrive_01.m4a",
+          "durationMs": 416,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.61,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 13,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.92
+        }
+      ]
+    },
+    "ability.scan": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/scan_01.wav",
+          "aac": "ability/scan_01.m4a",
+          "durationMs": 437,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -26.32,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.07
+        }
+      ]
+    },
+    "ability.firezone": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/firezone_01.wav",
+          "aac": "ability/firezone_01.m4a",
+          "durationMs": 762,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.5,
+          "sources": [
+            {
+              "file": "warsong/foley - potion failure.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.78
+        }
+      ]
+    },
+    "ability.gravity": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/gravity_01.wav",
+          "aac": "ability/gravity_01.m4a",
+          "durationMs": 524,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.5,
+          "sources": [
+            {
+              "file": "warsong/foley - clank.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.89
+        }
+      ]
+    },
+    "ability.cloak": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/cloak_01.wav",
+          "aac": "ability/cloak_01.m4a",
+          "durationMs": 165,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.59,
+          "sources": [
+            {
+              "file": "warsong/foley - swishes.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.38
+        }
+      ]
+    },
+    "ability.deadeye": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/deadeye_01.wav",
+          "aac": "ability/deadeye_01.m4a",
+          "durationMs": 193,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -32.43,
+          "sources": [
+            {
+              "file": "kenney/metalLatch.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalLatch.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.92
+        }
+      ]
+    },
+    "ability.heal": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/heal_01.wav",
+          "aac": "ability/heal_01.m4a",
+          "durationMs": 731,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -30.59,
+          "sources": [
+            {
+              "file": "warsong/foley - clothes.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.01
+        },
+        {
+          "wav": "ability/heal_02.wav",
+          "aac": "ability/heal_02.m4a",
+          "durationMs": 496,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -30.66,
+          "sources": [
+            {
+              "file": "warsong/foley - quaff.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.83
+        }
+      ]
+    },
+    "ability.revive": {
+      "bus": "ability",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/revive_01.wav",
+          "aac": "ability/revive_01.m4a",
+          "durationMs": 449,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -29.81,
+          "sources": [
+            {
+              "file": "warsong/foley - clothes.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.57
+        },
+        {
+          "wav": "ability/revive_02.wav",
+          "aac": "ability/revive_02.m4a",
+          "durationMs": 762,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -33.18,
+          "sources": [
+            {
+              "file": "warsong/foley - chain a.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.13
+        }
+      ]
+    },
+    "ability.drone": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/drone_01.wav",
+          "aac": "ability/drone_01.m4a",
+          "durationMs": 311,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.76,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 6,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.55
+        }
+      ]
+    },
+    "ability.drone_move": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/drone_move_01.wav",
+          "aac": "ability/drone_move_01.m4a",
+          "durationMs": 387,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -27.59,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.08
+        }
+      ]
+    },
+    "ability.turret": {
+      "bus": "ability",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "ability/turret_01.wav",
+          "aac": "ability/turret_01.m4a",
+          "durationMs": 472,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.49,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 14,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.74
+        },
+        {
+          "wav": "ability/turret_02.wav",
+          "aac": "ability/turret_02.m4a",
+          "durationMs": 306,
+          "peakDbfs": -12.0,
+          "rmsDbfs": -28.52,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 15,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -11.98
+        }
+      ]
+    },
+    "interface.wave": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/wave_01.wav",
+          "aac": "interface/wave_01.m4a",
+          "durationMs": 332,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -38.68,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.47
+        }
+      ]
+    },
+    "interface.victory": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/victory_01.wav",
+          "aac": "interface/victory_01.m4a",
+          "durationMs": 624,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -33.6,
+          "sources": [
+            {
+              "file": "warsong/foley - clank.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0,
+              "relative_gain": 0.65,
+              "playback_rate": 1.0
+            },
+            {
+              "file": "warsong/foley - chain a.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "time_offset_seconds": 0.16,
+              "relative_gain": 0.5,
+              "playback_rate": 1.0
+            }
+          ],
+          "decodedAacPeakDbfs": -12.98
+        }
+      ]
+    },
+    "interface.warning": {
+      "bus": "interface",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/warning_01.wav",
+          "aac": "interface/warning_01.m4a",
+          "durationMs": 207,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -35.96,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.42
+        }
+      ]
+    },
+    "interface.death": {
+      "bus": "interface",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/death_01.wav",
+          "aac": "interface/death_01.m4a",
+          "durationMs": 354,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -31.01,
+          "sources": [
+            {
+              "file": "warsong/foley - crunchy impacts.wav",
+              "segment": 5,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.74
+        }
+      ]
+    },
+    "interface.loading": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/loading_01.wav",
+          "aac": "interface/loading_01.m4a",
+          "durationMs": 344,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -34.36,
+          "sources": [
+            {
+              "file": "warsong/foley - rolling sounds.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.22
+        }
+      ]
+    },
+    "interface.upgrade": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/upgrade_01.wav",
+          "aac": "interface/upgrade_01.m4a",
+          "durationMs": 350,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -32.45,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 3,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.35
+        }
+      ]
+    },
+    "interface.purchase": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/purchase_01.wav",
+          "aac": "interface/purchase_01.m4a",
+          "durationMs": 337,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -35.59,
+          "sources": [
+            {
+              "file": "kenney/handleCoins2.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/handleCoins2.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.28
+        }
+      ]
+    },
+    "interface.chest": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/chest_01.wav",
+          "aac": "interface/chest_01.m4a",
+          "durationMs": 302,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -35.06,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.01
+        },
+        {
+          "wav": "interface/chest_02.wav",
+          "aac": "interface/chest_02.m4a",
+          "durationMs": 479,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -38.85,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 6,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.02
+        }
+      ]
+    },
+    "interface.interact": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/interact_01.wav",
+          "aac": "interface/interact_01.m4a",
+          "durationMs": 193,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -33.43,
+          "sources": [
+            {
+              "file": "kenney/metalLatch.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalLatch.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.45
+        }
+      ]
+    },
+    "interface.footprint": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/footprint_01.wav",
+          "aac": "interface/footprint_01.m4a",
+          "durationMs": 144,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -30.23,
+          "sources": [
+            {
+              "file": "warsong/foley - footsteps.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.04
+        }
+      ]
+    },
+    "interface.downed": {
+      "bus": "interface",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/downed_01.wav",
+          "aac": "interface/downed_01.m4a",
+          "durationMs": 445,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -29.05,
+          "sources": [
+            {
+              "file": "kenney/impactSoft_heavy_001.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactSoft_heavy_001.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.01
+        }
+      ]
+    },
+    "interface.reload_done": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/reload_done_01.wav",
+          "aac": "interface/reload_done_01.m4a",
+          "durationMs": 274,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -31.2,
+          "sources": [
+            {
+              "file": "warsong/foley - metal shlunk.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.34
+        }
+      ]
+    },
+    "interface.pickup_tick": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/pickup_tick_01.wav",
+          "aac": "interface/pickup_tick_01.m4a",
+          "durationMs": 256,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -37.93,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 4,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.65
+        }
+      ]
+    },
+    "interface.ability_ready": {
+      "bus": "interface",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/ability_ready_01.wav",
+          "aac": "interface/ability_ready_01.m4a",
+          "durationMs": 282,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -30.31,
+          "sources": [
+            {
+              "file": "warsong/foley - metal slide.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -12.81
+        }
+      ]
+    },
+    "interface.zone": {
+      "bus": "interface",
+      "priority": 90,
+      "maxInstances": 2,
+      "gainDb": -9,
+      "description": "Feedback on verified gameplay/UI event; not a replacement for state handling.",
+      "variants": [
+        {
+          "wav": "interface/zone_01.wav",
+          "aac": "interface/zone_01.m4a",
+          "durationMs": 369,
+          "peakDbfs": -13.0,
+          "rmsDbfs": -34.89,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 2,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.07
+        }
+      ]
+    },
+    "ui.tap": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/tap_01.wav",
+          "aac": "ui/tap_01.m4a",
+          "durationMs": 292,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -41.39,
+          "sources": [
+            {
+              "file": "kenney/metalClick.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalClick.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.96
+        }
+      ]
+    },
+    "ui.back": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/back_01.wav",
+          "aac": "ui/back_01.m4a",
+          "durationMs": 240,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -35.32,
+          "sources": [
+            {
+              "file": "warsong/foley - rolling sounds.wav",
+              "segment": 0,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.22
+        }
+      ]
+    },
+    "ui.tab": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/tab_01.wav",
+          "aac": "ui/tab_01.m4a",
+          "durationMs": 267,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -39.07,
+          "sources": [
+            {
+              "file": "warsong/foley - metal clank.wav",
+              "segment": 6,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.01
+        }
+      ]
+    },
+    "ui.confirm": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/confirm_01.wav",
+          "aac": "ui/confirm_01.m4a",
+          "durationMs": 292,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -36.76,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 1,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.65
+        }
+      ]
+    },
+    "ui.deny": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/deny_01.wav",
+          "aac": "ui/deny_01.m4a",
+          "durationMs": 174,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -33.29,
+          "sources": [
+            {
+              "file": "kenney/impactGeneric_light_002.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/impact-sounds",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/impact-sounds/Audio/impactGeneric_light_002.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -13.75
+        }
+      ]
+    },
+    "ui.countdown": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/countdown_01.wav",
+          "aac": "ui/countdown_01.m4a",
+          "durationMs": 193,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -34.43,
+          "sources": [
+            {
+              "file": "kenney/metalLatch.ogg",
+              "creator": "Kenney",
+              "license": "CC0 1.0",
+              "source": "https://kenney.nl/assets/rpg-audio",
+              "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/main/assets/kenney/rpg-audio/Audio/metalLatch.ogg",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.04
+        }
+      ]
+    },
+    "ui.deploy": {
+      "bus": "interface",
+      "priority": 65,
+      "maxInstances": 2,
+      "gainDb": -12,
+      "description": "UI feedback, dry/non-spatial.",
+      "variants": [
+        {
+          "wav": "ui/deploy_01.wav",
+          "aac": "ui/deploy_01.m4a",
+          "durationMs": 292,
+          "peakDbfs": -14.0,
+          "rmsDbfs": -33.46,
+          "sources": [
+            {
+              "file": "warsong/foley - door and latch.wav",
+              "segment": 7,
+              "creator": "Wareya (Warsong)",
+              "license": "CC0 1.0",
+              "source": "https://warsong.pages.dev/sounds/rpg/",
+              "download": "https://warsong.pages.dev/sounds/rpg%20foley.zip",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ],
+          "decodedAacPeakDbfs": -14.12
+        }
+      ]
+    }
+  },
+  "runtimeEncoding": {
+    "codec": "AAC-LC",
+    "container": "M4A",
+    "bitrateKbps": 88,
+    "encoderInputGainDb": 0
+  }
+}
